@@ -1,0 +1,10 @@
+# Dart / pub
+.dart_tool/
+.packages
+pubspec.lock
+build/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
