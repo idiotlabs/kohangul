@@ -78,9 +78,8 @@ String pickJosa(String word, String pair) {
     );
   }
   final (hasBatchim, isRieul) = _finalSound(word);
-  final useBatchimForm = rule.lieulIsNoBatchim
-      ? (hasBatchim && !isRieul)
-      : hasBatchim;
+  final useBatchimForm =
+      rule.lieulIsNoBatchim ? (hasBatchim && !isRieul) : hasBatchim;
   return useBatchimForm ? rule.batchimForm : rule.noForm;
 }
 

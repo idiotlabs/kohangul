@@ -1,7 +1,7 @@
 name: kohangul
 description: >-
-  A consolidated Korean-text toolkit for Dart — josa (particle) selection,
-  choseong (초성) search, jamo disassemble/assemble, and batchim detection.
+  Korean-text toolkit for Dart: josa (조사) particle selection, choseong (초성)
+  search, number-to-Hangul, jamo assemble/disassemble, and batchim detection.
 version: 0.1.0
 repository: https://github.com/idiotlabs/kohangul
 issue_tracker: https://github.com/idiotlabs/kohangul/issues
@@ -16,5 +16,5 @@ environment:
   sdk: ^3.4.0
 
 dev_dependencies:
-  lints: ^4.0.0
+  lints: ^6.0.0
   test: ^1.25.0
