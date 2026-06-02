@@ -104,10 +104,24 @@ composeSyllable('ㄱ', 'ㅏ', 'ㅄ');          // '값'
 isHangulSyllable('한');                    // true
 ```
 
+### Number → Korean
+
+The readings people get wrong by hand: Sino-Korean digit grouping (만/억) and
+the native attributive forms (스무, not 스물, before a counter).
+
+```dart
+sinoKorean(1234);          // '천이백삼십사'
+sinoKorean(12345);         // '일만이천삼백사십오'
+sinoKorean(0);             // '영'
+
+nativeKorean(21);          // '스물하나'   (cardinal)
+nativeKoreanCounter(20);   // '스무'       → '스무 살'
+nativeKoreanCounter(21);   // '스물한'     → '스물한 명'
+```
+
 ## Roadmap
 
 - [ ] `romanize()` — Revised Romanization with pronunciation rules (assimilation)
-- [ ] Number → Hangul (일, 이, 삼 … / 하나, 둘, 셋 …)
 - [ ] More josa pairs and standalone English-final handling
 
 Issues and PRs welcome.

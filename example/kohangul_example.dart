@@ -19,4 +19,8 @@ void main() {
   // Batchim detection.
   print(hasBatchim('강')); // true
   print(getBatchim('값')); // ㅄ
+
+  // Number to Korean.
+  print(sinoKorean(12345)); // 일만이천삼백사십오
+  print(nativeKoreanCounter(20)); // 스무  → 스무 살
 }

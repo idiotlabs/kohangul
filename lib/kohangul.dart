@@ -23,3 +23,4 @@ export 'src/hangul.dart'
         isHangulJamo,
         isHangulSyllable;
 export 'src/josa.dart' show josa, pickJosa, supportedJosa;
+export 'src/number.dart' show nativeKorean, nativeKoreanCounter, sinoKorean;
