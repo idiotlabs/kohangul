@@ -32,21 +32,11 @@ hasBatchim('강');                // true
 
 ## English
 
-### Why
-
-The JS world has [`es-hangul`](https://github.com/toss/es-hangul) (44k+ weekly
-downloads). Dart had the same logic scattered across several small,
-half-maintained packages — so you ended up gluing three of them together.
-`kohangul` puts the essentials in one place with a clean API and a real test
-suite.
-
-Most Korean string bugs are edge cases: which particle to attach, the irregular
-ㄹ batchim in `으로/로`, the `스무` vs `스물` distinction before a counter, the
-만/억 grouping in number readings, or relinking final consonants when you
-assemble jamo. `kohangul` ships with tests for exactly those cases.
-
-Pure Dart, zero dependencies, no platform channels — works in Flutter, server,
-and CLI projects alike.
+Pure Dart, zero dependencies — works in Flutter, server, and CLI. Dart's Korean
+text helpers were scattered across small, half-maintained packages; `kohangul`
+consolidates the essentials, with tests for the edge cases that actually bite —
+the `으로/로` ㄹ exception, `스무` vs `스물` before a counter, 만/억 grouping in
+number readings, and 연음 when assembling jamo.
 
 ### Install
 
@@ -126,18 +116,10 @@ isHangulSyllable('한');                     // true
 
 ## 한국어
 
-### 왜 만들었나
-
-JS에는 [`es-hangul`](https://github.com/toss/es-hangul)(주간 다운로드 44k+)이
-있습니다. Dart에는 같은 기능이 작고 관리가 끊긴 패키지 여러 개로 흩어져 있어,
-결국 서너 개를 붙여 써야 했습니다. `kohangul`은 그 핵심을 깔끔한 API와 실제
-테스트 스위트로 한 곳에 모았습니다.
-
-한국어 문자열 버그는 대부분 엣지 케이스입니다 — 어떤 조사를 붙일지, `으로/로`의
-ㄹ 받침 예외, 단위 앞 `스무`/`스물` 구분, 숫자 읽기의 만/억 자릿수, 자모를 조합할
-때의 연음. `kohangul`은 바로 그 케이스들을 테스트로 보장합니다.
-
-순수 Dart, 의존성 0, 플랫폼 채널 없음 — Flutter·서버·CLI 어디서나 동작합니다.
+순수 Dart, 의존성 0 — Flutter·서버·CLI 어디서나. Dart에 흩어져 있던 한국어 텍스트
+처리를 `kohangul` 하나로 모았고, 실제로 자주 틀리는 엣지 케이스를 테스트로
+보장합니다 — `으로/로` ㄹ 예외, 단위 앞 `스무`/`스물`, 숫자의 만/억 자릿수, 자모
+조합 시 연음.
 
 ### 설치
 
