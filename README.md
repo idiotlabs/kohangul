@@ -1,5 +1,7 @@
 # kohangul
 
+[Run a Dart example with 초성 search and Korean particles](https://idiotlabs.github.io/oss-tools/guides/korean-search/) · [한국어 예제](https://idiotlabs.github.io/oss-tools/guides/search.dart)
+
 [![pub package](https://img.shields.io/pub/v/kohangul.svg)](https://pub.dev/packages/kohangul)
 [![Dart](https://img.shields.io/badge/dart-%3E%3D3.4-blue.svg)](https://dart.dev)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
